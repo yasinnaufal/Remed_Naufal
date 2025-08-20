@@ -1,0 +1,9 @@
+1) composer create-project laravel/laravel calon-mhs
+2) cd calon-mhs
+3) cp .env.example .env && php artisan key:generate
+4) composer require filament/filament:"^3.2" && php artisan filament:install
+5) Set DB di .env (lihat .env.example.additions)
+6) Ekstrak ZIP ini ke root project (izin overwrite)
+7) php artisan migrate --seed
+8) php artisan make:filament-user
+9) php artisan serve => buka /admin
